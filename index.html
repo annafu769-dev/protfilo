@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Annafu Uddin Simanto | Data Analyst & Web Designer</title>
+    <link rel="stylesheet" href="index.css" />
+
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-flex">
+            <a href="#home" class="brand">SIMANTO<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="Annafu_Uddin_Simanto_CV.pdf" download class="btn-outline">Download CV</a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container hero-flex">
+            <div class="hero-text">
+                <span class="subtitle">WELCOME TO MY PORTFOLIO</span>
+                <h1>Hi, I'm <span>Annafu Uddin Simanto</span></h1>
+                <h2>Web Designer</h2>
+                <p>Computer Science & Technology student based in Narayanganj, Bangladesh. .</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-primary">View My Projects</a>
+                    <a href="C:\Users\Simanto\protfilo\cv.docs\Annafu_Uddin_Simanto_CV.pdf" download class="btn-outline">Download CV</a>
+
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="C:\Users\Simanto\protfilo\portraite .png\logo\logo.png" alt="Annafu Uddin Simanto" />
+            </div>
+        </div>
+    </section>
+    <!-- 3. ABOUT ME SECTION (With Left Photo & Interactive Tabs) -->
+    <section id="about" class="section bg-darker">
+        <div class="container about-flex">
+            
+            <!-- Left Side: Portrait Photo -->
+            <div class="about-left">
+                <img src="C:\Users\Simanto\protfilo\portraite .png\photo.png" alt="Annafu Uddin Simanto" />
+            </div>
+
+            <!-- Right Side: Bio, Tabs & Progress Bars -->
+            <div class="about-right">
+                <span class="gradient-subtitle">My About Details</span>
+                <h2 class="about-heading">About Me</h2>
+                <p class="about-bio">Motivated Computer Science & Technology student specializing in <strong>Web Design</strong> and <strong>Frontend Development</strong>.</p>
+
+                <!-- Interactive Tab Buttons -->
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="openTab('skills-tab', this)">Main Skill</button>
+                    <button class="tab-btn" onclick="openTab('exp-tab', this)">Experience</button>
+                    <button class="tab-btn" onclick="openTab('edu-tab', this)">Education</button>
+                </div>
+
+                <!-- Tab 1: Main Skills (Gradient Progress Bars) -->
+                <div id="skills-tab" class="tab-content active-tab">
+                    <div class="skill-bar">
+                        <div class="skill-info"><span>Data Analysis & Excel</span><span>90%</span></div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span>SQL, MySQL & Power BI</span><span>85%</span></div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span>Web Design (HTML5, CSS3, Bootstrap)</span><span>85%</span></div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info"><span>Python & Google Colab</span><span>75%</span></div>
+                        <div class="progress-track"><div class="progress-fill" style="width: 75%;"></div></div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Experience & Training -->
+                <div id="exp-tab" class="tab-content">
+                    <ul class="info-list">
+                        <li><strong>Sales In-Charge</strong> — Local Clothing Store <span>(June 2025 – Aug 2025)</span><br>Managed POS checkouts, daily financial logs, and inventory records.</li>
+                        <li><strong>Data Analysis & Excel Course</strong> — Professional Training <span>(Completed)</span><br>Mastered pivot tables, lookup functions, and visualization dashboards.</li>
+                    </ul>
+                </div>
+
+                <!-- Tab 3: Education -->
+                <div id="edu-tab" class="tab-content">
+                    <ul class="info-list">
+                        <li><strong>Diploma in Computer Science & Technology</strong> — CCER Polytechnic Institute<br><span>2022 – Currently Studying (Expected Early 2027)</span></li>
+                        <li><strong>Secondary School Certificate (SSC), Science</strong> — Narayanganj High School and College<br><span>Passing Year: 2022 | GPA: 4.72 / 5.00</span></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+        <section id="skills" class="section">
+        <div class="container">
+            <div class="text-center">
+                <span class="gradient-subtitle">What I Can Do For You</span>
+                <h2 class="section-title" style="margin-bottom: 15px;">My Awesome Service</h2>
+                <p class="section-desc">Combining analytical precision with clean front-end web design to deliver actionable reports and modern websites.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-box">
+                    <div class="service-icon" style="color: #fd4766;">📊</div>
+                    <h3>Data Analysis & Cleaning</h3>
+                    <p>Cleaning, structuring, and profiling raw datasets in Excel and Python (Google Colab) to uncover clear patterns.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon" style="color: #38bdf8;">📈</div>
+                    <h3>BI Dashboards & Reporting</h3>
+                    <p>Building interactive visual reports and KPI dashboards using Power BI and advanced Excel Pivot Tables.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon" style="color: #2dd4bf;">🗄️</div>
+                    <h3>Database Management</h3>
+                    <p>Querying, filtering, and maintaining clean relational data structures using SQL, MySQL, and Oracle.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon" style="color: #4ade80;">💻</div>
+                    <h3>Responsive Web Design</h3>
+                    <p>Designing modern, mobile-friendly websites from scratch using semantic HTML5, CSS3 Flexbox, and Bootstrap.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon" style="color: #818cf8;">🎨</div>
+                    <h3>Portfolio & Landing Pages</h3>
+                    <p>Crafting sleek personal portfolios and business landing pages with clean typography and interactive UI.</p>
+                </div>
+                <div class="service-box">
+                    <div class="service-icon" style="color: #60a5fa;">📋</div>
+                    <h3>Data Entry & Hygiene</h3>
+                    <p>Auditing records, eliminating duplicate entries, and ensuring 100% accuracy across business spreadsheets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 5. FEATURED PROJECTS SECTION -->
+    <section id="projects" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <span class="tag">Python • Google Colab • Kaggle</span>
+                    <h3>Student Dropout Rate Analysis</h3>
+                    <p>Cleaned and explored a multi-variable Kaggle student dataset in Google Colab to uncover key academic and demographic factors driving dropout rates.</p>
+                </div>
+
+                <div class="project-card">
+                    <span class="tag">Microsoft Excel • Data Analysis</span>
+                    <h3>Streaming Platform Content Analysis</h3>
+                    <p>Analyzed multi-platform content catalogs across Netflix, Amazon Prime Video, and Disney+ using Pivot Tables and lookup functions to identify genre trends.</p>
+                </div>
+
+                <div class="project-card">
+                    <span class="tag">SQL • Database Hygiene</span>
+                    <h3>Student Data Hygiene Practice</h3>
+                    <p>Audited student records containing IDs, scores, and payment statuses—removing duplicate rows and standardizing missing values across tables.</p>
+                </div>
+
+                <div class="project-card">
+                    <span class="tag">HTML5 • CSS3 • Flexbox</span>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Designed and coded a responsive personal portfolio from scratch featuring a fixed navigation header, custom hero layout, and project cards.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT & FOOTER -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <p>Narayanganj Sadar, Narayanganj, Bangladesh</p>
+            <div class="contact-links">
+                <a href="mailto:annafuuddin769@gmail.com">annafuuddin769@gmail.com</a>
+                <span>|</span>
+                <a href="tel:+8801783132400">+880 1783-132400</a>
+                <span>|</span>
+                <a href="https://linkedin.com" target="_blank">LinkedIn Profile</a>
+            </div>
+            <p class="copyright">&copy; 2026 Annafu Uddin Simanto. Built with HTML5 & CSS3.</p>
+        </div>
+    </footer>
+    <script>
+        function openTab(tabId, btn) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active-tab'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active-tab');
+            btn.classList.add('active');
+        }
+    </script>
+</body>
+
+</body>
+</html>
